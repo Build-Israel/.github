@@ -2,42 +2,47 @@
 
 # Build Israel
 
-**Recreating Israel in Minecraft at a true 1:1 scale.**
+**Recreating Israel in Minecraft, block by block, at a 1:1 scale.**
 
-The Israeli team of [Build The Earth](https://buildtheearth.net/).
+The Israeli build team of [Build The Earth](https://buildtheearth.net/).
 
-[**Website**](https://buildisrael.net/) · [**Interactive map**](https://map.buildisrael.net/) · [**Our repositories**](https://github.com/orgs/Build-Israel/repositories)
+[Website](https://buildisrael.net/) · [Live Map](https://map.buildisrael.net/) · [BTE Team Page](https://buildtheearth.net/teams/il)
 
 </div>
 
 ---
 
-## About us
+## Building the technology behind the project
 
-Build Israel brings builders and developers together to recreate real-world places in Minecraft. Our work combines detailed construction, geospatial data and custom tools to make exploring the project and contributing to it easier.
+Build Israel is a community of builders and developers working together to recreate real-world places in Minecraft. Our development team builds the tools and systems that make this possible.
 
-### Development
+| Development area | Focus |
+| :--- | :--- |
+| Minecraft | Server plugins, building tools and player experience |
+| Web | Project website, interactive maps and community features |
+| Community | Discord integrations, bots and automation |
+| Infrastructure | Reliable, efficient and secure services |
 
-| Public project | Description |
-| --- | --- |
-| [NaturalDiagonalCalculator](https://github.com/Build-Israel/NaturalDiagonalCalculator) | A Minecraft building utility for calculating diagonal segments. |
+## Open source & collaboration
 
-We develop tools for the building community and maintain the systems behind the Minecraft project. Repository availability varies by project.
+We are working towards sharing selected tools with the wider Build The Earth community. Projects will be made public when they are ready for external use, with clear documentation and an appropriate license.
 
-### Get involved
+Browse our [public repositories](https://github.com/orgs/Build-Israel/repositories) or learn more about [contributing](https://github.com/Build-Israel/.github/blob/main/CONTRIBUTING.md).
 
-Interested in building, development or helping the community? Visit [our website](https://buildisrael.net/) to learn more about the project and how to get involved.
+## Join the development team
+
+We're looking for people who enjoy building useful things, solving technical problems and working with a community.
+
+Whether your interests are Minecraft plugin development, web development, mapping, infrastructure or automation, we'd love to hear from you. Experience is welcome, but curiosity and a willingness to learn matter too.
+
+**Interested?** Visit [buildisrael.net](https://buildisrael.net/) or our [official Build The Earth team page](https://buildtheearth.net/teams/il) to connect with the team.
 
 ---
 
-<div dir="rtl" align="right">
+<div align="center">
 
-## בונים את ישראל
+Part of a worldwide community rebuilding the Earth in Minecraft.
 
-בילד ישראל הוא הצוות הישראלי של Build The Earth, פרויקט קהילתי המשחזר מקומות אמיתיים במיינקראפט בקנה מידה 1:1.
-
-אנחנו משלבים בנייה מדויקת, מידע גאוגרפי ופיתוח כלים כדי ליצור חוויית ביקור ובנייה איכותית.
-
-רוצים להצטרף לצוות הבנייה, הפיתוח או לעזור לקהילה? בקרו ב[אתר הפרויקט](https://buildisrael.net/) וב[מפה האינטראקטיבית](https://map.buildisrael.net/).
+[Build The Earth](https://github.com/BuildTheEarth) · [Build Israel](https://buildisrael.net/)
 
 </div>
