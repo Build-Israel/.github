@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://avatars.githubusercontent.com/u/218997439?v=4" width="112" alt="Build Israel logo" />
+
 # Build Israel
 
 **Recreating Israel in Minecraft, block by block, at a 1:1 scale.**
