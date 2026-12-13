@@ -10,7 +10,7 @@
 
 The Israeli build team of [Build The Earth](https://buildtheearth.net/).
 
-[Website](https://buildisrael.net/) · [Live Map](https://map.buildisrael.net/) · [BTE Team Page](https://buildtheearth.net/teams/il)
+[Website](https://buildisrael.net/) · [Discord](https://discord.gg/X4MYZsYnXV) · [Live Map](https://map.buildisrael.net/) · [BTE Team Page](https://buildtheearth.net/teams/il)
 
 </div>
 
@@ -39,7 +39,7 @@ We're looking for people who enjoy building useful things, solving technical pro
 
 Whether your interests are Minecraft plugin development, web development, mapping, infrastructure or automation, we'd love to hear from you. Experience is welcome, but curiosity and a willingness to learn matter too.
 
-**Interested?** Visit [buildisrael.net](https://buildisrael.net/) or our [official Build The Earth team page](https://buildtheearth.net/teams/il) to connect with the team.
+**Interested in joining our development team?** Join the [Build Israel Discord server](https://discord.gg/X4MYZsYnXV) and send a direct message to **Kisos (`kisosmk`)**.
 
 ---
 
