@@ -4,7 +4,7 @@ Thank you for your interest in the Build Israel development team.
 
 ## Getting involved
 
-Visit [our website](https://buildisrael.net/) or the [official BTE team page](https://buildtheearth.net/teams/il) to connect with the community. We welcome contributions to public projects and inquiries from prospective developers.
+To join the development team, join the [Build Israel Discord server](https://discord.gg/X4MYZsYnXV) and send a direct message to **Kisos (`kisosmk`)**. We also welcome contributions to public projects.
 
 ## Working on a public repository
 
