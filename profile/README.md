@@ -2,7 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/Build-Israel/.github/main/profile/knesset-banner.jpg" alt="The Knesset in Jerusalem, recreated in Minecraft by Build Israel" width="100%" />
 
-<img src="https://avatars.githubusercontent.com/u/218997439?v=4" width="112" alt="Build Israel logo" />
+<img src="./logo-animated.gif" width="112" alt="Build Israel logo" />
+<!-- Animated globe adapted from BuildTheEarth/assets (logos/logo_3d.gif); credits: https://github.com/BuildTheEarth/assets/blob/main/CREDITS.md -->
 
 # Build Israel
 
